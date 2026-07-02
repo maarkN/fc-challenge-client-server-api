@@ -1,0 +1,16 @@
+# Banco SQLite gerado em tempo de execução
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Arquivo de saída gerado pelo cliente
+cotacao.txt
+
+# Binários compilados
+/client/client
+/server/server
+*.exe
+
+# Configuração local de sessão
+.claude/
